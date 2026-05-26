@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Millennium XTRA Cleaning Ltd | 𝑷𝒓𝒐𝒇𝒆𝒔𝒔𝒊𝒐𝒏𝒂𝒍 𝑷𝒆𝒔𝒕 𝑪𝒐𝒏𝒕𝒓𝒐𝒍 & 𝑪𝒍𝒆𝒂𝒏𝒊𝒏𝒈 𝑺𝒆𝒓𝒗𝒊𝒄𝒆𝒔</title>
+   
+    <script src="https://cdn.botpress.cloud/webchat/v3.6/inject.js"></script>
+<script src="https://files.bpcontent.cloud/2026/05/21/11/20260521115556-1Z725O6P.js" defer></script>
+      
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Professional residential, office, deep cleaning, and fumigation services. Get a spotless environment with Millennium Cleaning Services. Book online today.">
+    <meta name="keywords" content="cleaning services, deep cleaning, office cleaning, fumigation services, pest control, commercial cleaning, residential cleaning">
+    <meta name="author" content="Millennium Cleaning Services">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Premium Cleaning & Fumigation Services | Millennium Cleaning Services">
+    <meta property="og:description" content="Professional residential, corporate, and specialized cleaning services tailored to your needs.">
+    <meta property="og:url" content="https://millenniumcleaning.com">
+    <meta property="og:image" content="https://placehold.co/1200x630/0d6efd/white?text=Millennium+Cleaning">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Premium Cleaning & Fumigation Services">
+    <meta name="twitter:description" content="Professional cleaning services tailored to your needs. Get a free quote today!">
+    <meta name="twitter:image" content="https://placehold.co/1200x600/0d6efd/white?text=Millennium+Cleaning">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧹</text></svg>">
+    
+    <!-- Bootstrap 5.3 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        /* ========== CUSTOM STYLES ========== */
+        :root {
+            --primary: #0d6efd;
+            --primary-dark: #0b5ed7;
+            --secondary: #6c757d;
+            --dark: #212529;
+            --light: #f8f9fa;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            overflow-x: hidden;
+        }
+        
+            /* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.65) 100%), 
+        url('images/insta-mille-back.png');    background-size: cover;
+    background-position: center 30%;
+    background-repeat: no-repeat;
+    padding: 120px 0 140px 0;
+    position: relative;
+}
+        
+        @media (max-width: 768px) {
+            .hero-section {
+                padding: 80px 0 100px 0;
+                background-position: center 20%;
+            }
+            .hero-section .display-4 {
+                font-size: 2.2rem;
+            }
+        }
+        
+        .hero-section .badge {
+            background-color: var(--primary) !important;
+            letter-spacing: 0.5px;
+            font-weight: 600;
+        }
+        
+        /* Service Cards */
+        .service-card {
+            transition: all 0.35s ease-in-out;
+            border: none;
+            border-radius: 20px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+            background: white;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 35px -12px rgba(0,0,0,0.15);
+        }
+        
+        .icon-box {
+            font-size: 2.8rem;
+            color: var(--primary);
+            margin-bottom: 1.2rem;
+            transition: transform 0.2s ease;
+        }
+        
+        .service-card:hover .icon-box {
+            transform: scale(1.05);
+        }
+        
+        .max-w-xl {
+            max-width: 720px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        /* Trust Banner / Testimonial */
+        .trust-banner {
+            background: linear-gradient(120deg, #f8f9fa 0%, #ffffff 100%);
+            border-top: 1px solid rgba(0,0,0,0.05);
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+        
+        /* WhatsApp Floating Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            text-align: center;
+            font-size: 32px;
+            line-height: 60px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+            z-index: 1000;
+            transition: all 0.2s ease;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .whatsapp-float:hover {
+            background-color: #128C7E;
+            transform: scale(1.08);
+            color: white;
+            box-shadow: 0 8px 22px rgba(0,0,0,0.3);
+        }
+        
+        /* Footer styling */
+        footer {
+            background: #0a0e12;
+            border-top: 1px solid #1e2a36;
+        }
+        
+        footer a {
+            transition: color 0.2s ease;
+        }
+        
+        footer a:hover {
+            color: var(--primary) !important;
+            text-decoration: underline !important;
+        }
+        
+        /* Button enhancements */
+        .btn-primary {
+            background-color: var(--primary);
+            border-color: var(--primary);
+            transition: all 0.2s;
+        }
+        
+        .btn-primary:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 14px rgba(13,110,253,0.25);
+        }
+        
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        /* Navbar active link */
+        .navbar-nav .nav-link.active {
+            color: var(--primary) !important;
+            font-weight: 700;
+        }
+        
+        .navbar-brand {
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            font-size: 1.6rem;
+        }
+        
+        /* Smooth scroll behavior */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* Custom spacing utilities */
+        .tracking-wider {
+            letter-spacing: 0.08em;
+        }
+        
+        .opacity-90 {
+            opacity: 0.92;
+        }
+        
+        /* Glassmorphism effect for testimonial */
+        .bg-white.shadow-sm {
+            border-radius: 28px;
+            border: 1px solid rgba(0,0,0,0.03);
+        }
+    </style>
+</head>
+<body>
+
+
+    <!-- Navigation Header Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand text-primary fw-bold" href="index.html">
+                <i class="fas fa-broom me-2"></i>MILLENNIUM
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active fw-medium px-3" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link fw-medium px-3" href="#about-section">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link fw-medium px-3" href="#contact-footer">Contact</a></li>
+                </ul>
+                <a href="https://wa.me/2349054825150" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm px-4 rounded-pill ms-2">
+                    <i class="fab fa-whatsapp me-2"></i>Get Free Quote
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Hero Landing Screen -->
+    <header class="hero-section text-white text-center text-md-start">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8 col-xl-7">
+                    <span class="badge bg-primary px-3 py-2 rounded-pill mb-3 text-uppercase tracking-wider">Flawless Spaces, Every Single Time</span>
+                    <h1 class="display-4 fw-bold lh-sm mb-3">Professional Cleaning & Fumigation Services</h1>
+                    <p class="lead opacity-90 mb-4 pb-2">We provide top-tier residential, commercial, deep cleaning, and pest control solutions designed to keep your environment pristine and healthy.</p>
+                    <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center justify-content-md-start">
+                        <a href="https://wa.me/2349054825150" target="_blank" rel="noopener noreferrer" class="btn btn-light btn-lg px-4 fs-6 fw-semibold text-primary rounded-3 shadow-sm">
+                            <i class="fab fa-whatsapp me-2"></i>Book a Cleaner Now
+                        </a>
+                        <a href="#contact-footer" class="btn btn-outline-light btn-lg px-4 fs-6 fw-semibold rounded-3">
+                            Contact Our Office
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Core Services Overview Grid -->
+    <section class="services-grid py-5 my-3">
+        <div class="container">
+            <div class="text-center max-w-xl mx-auto mb-5">
+                <h2 class="fw-bold text-dark">Our Professional Services</h2>
+                <div class="bg-primary mx-auto my-3" style="width: 65px; height: 3.5px; border-radius: 2px;"></div>
+                <p class="text-muted">Tailored cleaning programs meticulously detailed to match your lifestyle and corporate requirements.</p>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Service 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 p-4 service-card">
+                        <div class="icon-box"><i class="fas fa-home"></i></div>
+                        <h4 class="fw-bold mb-2">Residential Cleaning</h4>
+                        <p class="text-muted small mb-0">Standard routine dusting, sweeping, mopping, and comprehensive housekeeping for pristine living rooms, kitchens, and bedrooms.</p>
+                    </div>
+                </div>
+                <!-- Service 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 p-4 service-card">
+                        <div class="icon-box"><i class="fas fa-building"></i></div>
+                        <h4 class="fw-bold mb-2">Office & Corporate</h4>
+                        <p class="text-muted small mb-0">Enhance office morale and presentation. High-efficiency commercial property cleaning scheduled around standard working hours.</p>
+                    </div>
+                </div>
+                <!-- Service 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 p-4 service-card">
+                        <div class="icon-box"><i class="fas fa-sparkles"></i></div>
+                        <h4 class="fw-bold mb-2">Post-Construction Deep Clean</h4>
+                        <p class="text-muted small mb-0">Heavy-duty dust elimination, paint speck scrubbing, window washing, and debris preparation for immediate building occupancy.</p>
+                    </div>
+                </div>
+                <!-- Service 4 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 p-4 service-card">
+                        <div class="icon-box"><i class="fas fa-spray-can"></i></div>
+                        <h4 class="fw-bold mb-2">Fumigation & Pest Control</h4>
+                        <p class="text-muted small mb-0">Eco-safe, rigorous treatment protocols eliminating structural infestations of bed bugs, rodents, termites, and flying insect pests.</p>
+                    </div>
+                </div>
+                <!-- Service 5 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 p-4 service-card">
+                        <div class="icon-box"><i class="fas fa-soap"></i></div>
+                        <h4 class="fw-bold mb-2">Carpet & Upholstery</h4>
+                        <p class="text-muted small mb-0">Advanced soil hot-water extraction restoring colors, textures, and health variables to rugs, heavy drapes, and fabric sofas.</p>
+                    </div>
+                </div>
+                <!-- Service 6 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 p-4 service-card">
+                        <div class="icon-box"><i class="fas fa-hands-bubbles"></i></div>
+                        <h4 class="fw-bold mb-2">Move-In / Move-Out</h4>
+                        <p class="text-muted small mb-0">Detailed detailing of cabinetry interior, baseboards, interior windows, and appliances ensuring maximum lease deposit returns.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section (ID for navigation) -->
+    <section id="about-section" class="trust-banner py-5">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-3">Why Smart Spaces Choose Millennium Cleaning Services</h2>
+                    <p class="text-muted mb-4">We combine rigorous, industry-grade training protocols with client-first service terms to protect your environment effortlessly.</p>
+                    
+                    <div class="d-flex align-items-start mb-3">
+                        <div class="text-primary me-3 mt-1"><i class="fas fa-check-circle fa-lg"></i></div>
+                        <div>
+                            <h5 class="fw-bold mb-1">Vetted, Professional Staff</h5>
+                            <p class="text-muted small">Every single cleaner on our roster passes severe background security verification and strict functional standard evaluation checks.</p>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-start mb-3">
+                        <div class="text-primary me-3 mt-1"><i class="fas fa-check-circle fa-lg"></i></div>
+                        <div>
+                            <h5 class="fw-bold mb-1">Tailored Budget Scheduling</h5>
+                            <p class="text-muted small">Daily, weekly, bi-weekly, or casual one-off bookings structurally designed to match strict financial boundaries.</p>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-start mb-3">
+                        <div class="text-primary me-3 mt-1"><i class="fas fa-shield-alt fa-lg"></i></div>
+                        <div>
+                            <h5 class="fw-bold mb-1">Eco-Friendly Products</h5>
+                            <p class="text-muted small">We prioritize biodegradable, non-toxic cleaning agents safe for children, pets, and the planet without compromising results.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="p-4 bg-white shadow-lg rounded-4">
+                        <h4 class="fw-bold mb-3 text-center">What Our Clients Say</h4>
+                        <i class="fas fa-quote-left text-primary opacity-50 mb-2 fs-4"></i>
+                        <p class="fst-italic text-muted">"Millennium transformed our corporate workspace in one weekend. The attention to detail on glass panels and deep carpet wash was unmatched. Highly recommended!"</p>
+                        <h6 class="fw-bold mb-0 text-center text-primary">— Corporate Operations Lead</h6>
+                        <hr class="my-3">
+                        <i class="fas fa-quote-left text-primary opacity-50 mb-2 fs-4"></i>
+                        <p class="fst-italic text-muted">"The fumigation service eliminated years of termite damage risk. Professional, punctual and very thorough. Best decision ever."</p>
+                        <h6 class="fw-bold mb-0 text-center text-primary">— Residential Client, Lagos</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom Conversion Call To Action -->
+    <section class="cta-section bg-primary text-white text-center py-5">
+        <div class="container py-3">
+            <h2 class="fw-bold mb-3">Need Professional Cleaning Diagnostics Right Away?</h2>
+            <p class="lead opacity-90 mb-4 max-w-lg mx-auto">Skip complex booking forms. Tell our operations dispatch exactly what you need sorted via chat instantly.</p>
+            <a href="https://wa.me/2349054825150" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-lg px-5 rounded-pill shadow-lg">
+                <i class="fab fa-whatsapp me-2"></i>Chat with Us Now
+            </a>
+        </div>
+    </section>
+
+    <!-- Main Dynamic Footer (Contact section integrated) -->
+    <footer id="contact-footer" class="text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4 mb-4">
+                <div class="col-md-5">
+                    <h5 class="fw-bold mb-3 text-primary"><i class="fas fa-broom me-2"></i>MILLENNIUM</h5>
+                    <p class="text-white-50 small">Our objective is clear and precise: setting modern industry records for absolute hygiene and pest protection management across every clean.</p>
+                    <div class="mt-3">
+                        <span class="badge bg-primary bg-opacity-25 text-light small px-3 py-2">⭐ Trusted by 2,000+ happy clients</span>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <h5 class="fw-bold mb-3">Quick Navigation</h5>
+                    <ul class="list-unstyled text-white-50 small">
+                        <li class="mb-2"><a href="index.html" class="text-white-50 text-decoration-none">🏠 Home</a></li>
+                        <li class="mb-2"><a href="#about-section" class="text-white-50 text-decoration-none">📋 About Company</a></li>
+                        <li class="mb-2"><a href="#contact-footer" class="text-white-50 text-decoration-none">📞 Contact Desk</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3">Direct Support Desk</h5>
+                    <ul class="list-unstyled text-white-50 small">
+                        <li class="mb-2"><i class="fas fa-globe text-primary me-2"></i> millenniumcleaning.com</li>
+                        <li class="mb-2"><i class="fab fa-whatsapp text-primary me-2"></i> +234 905 482 5150</li>
+                        <li class="mb-2"><i class="fas fa-envelope text-primary me-2"></i> hello@millenniumcleaning.com</li>
+                        <li class="mb-2"><i class="fas fa-clock text-primary me-2"></i> Mon - Sat: 7:00 AM – 6:00 PM</li>
+                    </ul>
+                    <div class="mt-2">
+                        <a href="https://wa.me/2349054825150" class="text-white me-3 fs-5" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="text-white me-3 fs-5" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-white fs-5" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-secondary opacity-25">
+            <div class="text-center text-white-50 small pt-2">
+                <p>&copy; <span id="currentYear"></span> Millennium Cleaning Services. All Rights Reserved. | Excellence in Every Sweep</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap Bundle with Popper JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript (All-in-one) -->
+    <script>
+        // ========================
+        // Millennium Cleaning Services - Main JavaScript
+        // ========================
+        
+        (function() {
+            // 1. Dynamic Copyright Year
+            const yearSpan = document.getElementById('currentYear');
+            if (yearSpan) {
+                yearSpan.textContent = new Date().getFullYear();
+            }
+            
+            // 2. Smooth scrolling for anchor links (for about and contact footer)
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const targetId = this.getAttribute('href');
+                    if (targetId === "#" || targetId === "") return;
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        e.preventDefault();
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                        // Update URL without jumping (optional)
+                        history.pushState(null, null, targetId);
+                    }
+                });
+            });
+            
+            // 3. Add active class to navbar links based on scroll position (basic highlight)
+            const sections = document.querySelectorAll('section[id], header[id]');
+            const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+            
+            function updateActiveLink() {
+                let current = '';
+                const scrollPos = window.scrollY + 150;
+                
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    if (scrollPos >= sectionTop && scrollPos < sectionTop + sectionHeight) {
+                        current = section.getAttribute('id');
+                    }
+                });
+                
+                // Special handling for hero index vs about etc.
+                if (window.scrollY < 200) current = '';
+                
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    const href = link.getAttribute('href');
+                    if (href === '#about-section' && current === 'about-section') {
+                        link.classList.add('active');
+                    } else if (href === '#contact-footer' && current === 'contact-footer') {
+                        link.classList.add('active');
+                    } else if ((href === 'index.html' || href === '/') && current === '') {
+                        link.classList.add('active');
+                    } else if (href === 'index.html' && window.scrollY < 150) {
+                        link.classList.add('active');
+                    }
+                });
+            }
+            
+            // initial call and event listener
+            window.addEventListener('scroll', updateActiveLink);
+            window.addEventListener('load', updateActiveLink);
+            
+            // 4. Preloader / Basic performance: add "loaded" class to body
+            document.body.classList.add('js-loaded');
+            
+            // 5. Optional: Handle WhatsApp click tracking (simple console log)
+            const whatsappButtons = document.querySelectorAll('a[href*="wa.me"]');
+            whatsappButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    console.log('WhatsApp inquiry initiated - Millennium Cleaning');
+                });
+            });
+            
+            // 6. Service card subtle entrance effect (on scroll reveal fade-in-up)
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: "0px 0px -20px 0px"
+            };
+            
+            const fadeObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                        fadeObserver.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+            
+            // Apply initial style to service cards and observe them
+            const serviceCards = document.querySelectorAll('.service-card');
+            serviceCards.forEach((card, idx) => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = `opacity 0.6s cubic-bezier(0.2, 0.9, 0.4, 1.1) ${idx * 0.05}s, transform 0.5s ease`;
+                fadeObserver.observe(card);
+            });
+            
+            // Also fading for testimonial block
+            const testimonialBox = document.querySelector('.bg-white.shadow-lg.rounded-4');
+            if (testimonialBox) {
+                testimonialBox.style.opacity = '0';
+                testimonialBox.style.transform = 'translateY(20px)';
+                testimonialBox.style.transition = 'opacity 0.6s ease 0.2s, transform 0.5s ease';
+                fadeObserver.observe(testimonialBox);
+            }
+            
+            // 7. Fix mobile menu close after clicking anchor (UX improvement)
+            const navCollapse = document.querySelector('.navbar-collapse');
+            const navLinksAll = document.querySelectorAll('.navbar-nav .nav-link');
+            if (navCollapse) {
+                navLinksAll.forEach(link => {
+                    link.addEventListener('click', () => {
+                        if (navCollapse.classList.contains('show')) {
+                            const bsCollapse = new bootstrap.Collapse(navCollapse, {
+                                toggle: false
+                            });
+                            bsCollapse.hide();
+                        }
+                    });
+                });
+            }
+            
+            // 8. Console greeting for performance (optional)
+            console.log('Millennium Cleaning Services | Professional Cleaning Solutions Loaded ✅');
+        })();
+    </script>
+</body>
+</html>
